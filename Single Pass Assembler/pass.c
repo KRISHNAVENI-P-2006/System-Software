@@ -26,7 +26,6 @@ int main(){
     FILE *fp=fopen("output.txt","w");
     FILE *opt=fopen("optab.txt","r");
     FILE *in=fopen("input.txt","r");
-    FILE *sym=fopen("symtab.txt","w");
 
     if(!fp || !opt || !in || !sym){
         printf("Error in acessing file");
